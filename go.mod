@@ -1,6 +1,6 @@
 module github.com/gkwa/fragiledonkey
 
-go 1.24.0
+go 1.25.0
 
 toolchain go1.25.1
 
@@ -13,7 +13,7 @@ require (
 	github.com/spf13/viper v1.21.0
 	github.com/taylormonacelli/goldbug v0.0.6
 	github.com/taylormonacelli/lemondrop v0.0.20
-	golang.org/x/sync v0.17.0
+	golang.org/x/sync v0.21.0
 )
 
 require (
@@ -46,5 +46,5 @@ require (
 	github.com/taylormonacelli/somespider v0.0.0-20240127160314-1cf65a8b592b // indirect
 	go.yaml.in/yaml/v3 v3.0.4 // indirect
 	golang.org/x/sys v0.29.0 // indirect
-	golang.org/x/text v0.28.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
